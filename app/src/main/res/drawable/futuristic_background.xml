@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Main futuristic gradient background -->
+    <item>
+        <shape>
+            <gradient
+                android:angle="135"
+                android:startColor="@color/dark_background"
+                android:centerColor="@color/colorPrimaryDark"
+                android:endColor="@color/navy_gradient_end"
+                android:type="linear" />
+        </shape>
+    </item>
+
+    <!-- Subtle glass overlay -->
+    <item>
+        <shape>
+            <gradient
+                android:angle="45"
+                android:startColor="#08FFFFFF"
+                android:centerColor="#03FFFFFF"
+                android:endColor="#12FFFFFF"
+                android:type="linear" />
+        </shape>
+    </item>
+
+    <!-- Subtle border -->
+    <item>
+        <shape>
+            <stroke android:width="1dp" android:color="@color/electric_blue" />
+        </shape>
+    </item>
+</layer-list>

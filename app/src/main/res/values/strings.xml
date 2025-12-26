@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Spotter GPS</string>
+    <string name="bluetooth_permission_title">Bluetooth Permission Required</string>
+    <string name="bluetooth_permission_grant">This app needs Bluetooth permission to connect to devices. Please grant the permission to continue.</string>
+    <string name="bluetooth_permission_denied">Bluetooth permission was denied. You can enable it in Settings under Apps > %s > Permissions.</string>
+    <string name="no_bluetooth_adapter">Bluetooth adapter not found</string>
+    <string name="bluetooth_not_enabled">Bluetooth is not enabled</string>
+    <string name="bluetooth_connecting">Connecting...</string>
+    <string name="bluetooth_connected">Connected</string>
+    <string name="bluetooth_disconnected">Disconnected</string>
+    <string name="bluetooth_connection_failed">Connection failed</string>
+    <string name="device_not_found">Device not found</string>
+    <string name="send">Send</string>
+    <string name="clear">Clear</string>
+    <string name="hex">Hex</string>
+    <string name="newline">Newline</string>
+    <string name="connect">Connect</string>
+    <string name="disconnect">Disconnect</string>
+    <string name="backgroundNotification">Background Service</string>
+    <string name="type_a_message">Type a message...</string>
+</resources>
+

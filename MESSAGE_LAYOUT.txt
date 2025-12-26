@@ -1,0 +1,200 @@
+╔══════════════════════════════════════════════════════════════╗
+║                                                              ║
+║          SPOTTER GPS - MESSAGE LAYOUT REFERENCE              ║
+║                                                              ║
+╚══════════════════════════════════════════════════════════════╝
+
+
+📱 CHAT SCREEN LAYOUT (WhatsApp-Style)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+┌────────────────────────────────────────────────────────┐
+│  ← Spotter GPS                                    ⋮    │  ← Top Bar
+├────────────────────────────────────────────────────────┤
+│                                                        │
+│  ╭─────────────────╮                                  │
+│  │ Connected       │                                  │  ← Status
+│  │ 12:30 PM        │                                  │     (Center)
+│  ╰─────────────────╯                                  │
+│                                                        │
+│  ╭──────────────────────╮                             │
+│  │ Hello from device    │                             │  ← Received
+│  │ 12:31 PM             │                             │     (LEFT)
+│  ╰──────────────────────╯                             │     (Gray)
+│                                                        │
+│                      ╭───────────────────────────╮    │
+│                      │ Command sent from app    │    │  ← Sent
+│                      │ 12:32 PM                 │    │     (RIGHT)
+│                      ╰───────────────────────────╯    │     (Blue)
+│                                                        │
+│  ╭──────────────────────╮                             │
+│  │ Response data        │                             │  ← Received
+│  │ 12:32 PM             │                             │     (LEFT)
+│  ╰──────────────────────╯                             │     (Gray)
+│                                                        │
+│                      ╭───────────────────────────╮    │
+│                      │ Another command          │    │  ← Sent
+│                      │ 12:33 PM                 │    │     (RIGHT)
+│                      ╰───────────────────────────╯    │     (Blue)
+│                                                        │
+├────────────────────────────────────────────────────────┤
+│  [Type a message...]                            [📤] │  ← Input Bar
+└────────────────────────────────────────────────────────┘
+
+
+MESSAGE TYPES & POSITIONS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1️⃣ SENT MESSAGES (You → Device)
+   Position: RIGHT side
+   Color: Blue (#1E3A8A)
+   Examples:
+   - Commands you type and send
+   - Data you transmit to GPS/Bluetooth device
+
+   Code: ChatMessage.TYPE_SENT
+
+2️⃣ RECEIVED MESSAGES (Device → You)
+   Position: LEFT side
+   Color: Gray (#374151)
+   Examples:
+   - GPS coordinates from device
+   - Sensor data
+   - Responses from Bluetooth device
+
+   Code: ChatMessage.TYPE_RECEIVED
+
+3️⃣ STATUS MESSAGES (System)
+   Position: CENTER
+   Color: Medium Gray (#6B7280)
+   Examples:
+   - "Connecting..."
+   - "Connected"
+   - "Connection lost"
+   - "Disconnected"
+
+   Code: ChatMessage.TYPE_STATUS
+
+
+COLOR SCHEME (Futuristic Glass Theme)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Background:
+  ▓▓▓▓▓  #0F172A (Dark Navy)
+  ▓▓▓▓▓  #1E293B (Navy Blue)
+
+Sent Bubbles:
+  ████  #1E3A8A (Blue)
+
+Received Bubbles:
+  ████  #374151 (Gray)
+
+Status Bubbles:
+  ████  #6B7280 (Medium Gray)
+
+Accent/Glow:
+  ████  #60A5FA (Bright Blue)
+  ████  #00BFFF (Neon Blue)
+
+Text:
+  ████  #FFFFFF (White)
+  ████  #E5E7EB (Light Gray)
+
+
+TYPICAL CONVERSATION FLOW
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+┌─────────────────────────────────────────────────────┐
+│                ╭──────────────╮                     │
+│                │ Connecting...│                     │  1. System status
+│                ╰──────────────╯                     │
+│                                                     │
+│                ╭──────────────╮                     │
+│                │ Connected    │                     │  2. Connection success
+│                ╰──────────────╯                     │
+│                                                     │
+│                     ╭────────────────────────╮     │
+│                     │ AT+GPS=?              │     │  3. You send command
+│                     ╰────────────────────────╯     │
+│                                                     │
+│  ╭───────────────────────────────╮                 │
+│  │ GPS: 40.7128, -74.0060       │                 │  4. Device responds
+│  ╰───────────────────────────────╯                 │
+│                                                     │
+│                     ╭────────────────────────╮     │
+│                     │ AT+STATUS?            │     │  5. Another command
+│                     ╰────────────────────────╯     │
+│                                                     │
+│  ╭───────────────────────────────╮                 │
+│  │ Status: OK, Signal: 5 bars   │                 │  6. Device responds
+│  ╰───────────────────────────────╯                 │
+└─────────────────────────────────────────────────────┘
+
+
+INTERFACE ELEMENTS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Top Bar:
+  ← Back button (when connected)
+  Spotter GPS (title)
+  ⋮ Menu button
+    ├─ Connect (if disconnected)
+    ├─ Disconnect (if connected)
+    ├─ Clear (clear messages)
+    ├─ Newline (settings)
+    ├─ Hex (toggle hex mode)
+    └─ Background Notification
+
+Input Bar:
+  [Type a message...] ← Text input field
+  [📤] ← Send button (FloatingActionButton)
+
+Chat Area:
+  RecyclerView with scrollable messages
+  Auto-scrolls to bottom on new message
+
+Bubble Design:
+  Rounded corners
+  Semi-transparent borders
+  Drop shadows
+  Glass morphism effect
+
+
+VERIFICATION CHECKLIST
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+After installing the app, verify:
+
+✅ Status messages appear in CENTER
+✅ When you type and send: message appears on RIGHT (blue)
+✅ When device responds: message appears on LEFT (gray)
+✅ All messages have timestamps
+✅ Messages are in bubbles/boxes
+✅ Background is dark navy blue
+✅ Send button is visible and works
+✅ Can scroll through message history
+
+
+TECHNICAL IMPLEMENTATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Files:
+  • ChatMessage.java      - Message data model
+  • ChatAdapter.java      - RecyclerView adapter
+  • TerminalFragment.java - Main chat screen
+
+Layouts:
+  • chat_message_sent.xml     - Right-aligned blue bubble
+  • chat_message_received.xml - Left-aligned gray bubble
+  • chat_message_status.xml   - Center-aligned gray bubble
+
+Drawables:
+  • chat_bubble_sent.xml     - Blue rounded rectangle
+  • chat_bubble_received.xml - Gray rounded rectangle
+  • chat_bubble_status.xml   - Medium gray rounded rectangle
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+This layout is NOW IMPLEMENTED and ready after you rebuild!
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+

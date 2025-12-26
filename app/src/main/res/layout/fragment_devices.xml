@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/background_primary">
+
+    <ListView
+        android:id="@android:id/list"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:divider="@color/futuristic_accent"
+        android:dividerHeight="1dp"
+        android:padding="16dp"
+        android:scrollbars="vertical" />
+
+    <TextView
+        android:id="@android:id/empty"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:text="🔵 Spotter GPS - Bluetooth Terminal\n\n📱 Tap the menu (⋮) for options\n🔄 Tap REFRESH to scan for devices"
+        android:textColor="@color/text_primary_light"
+        android:textSize="16sp"
+        android:padding="32dp"
+        android:lineSpacingExtra="4dp"
+        android:textAlignment="center" />
+
+</LinearLayout>

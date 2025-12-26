@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#d84315</color>
+    <color name="colorPrimaryDark">#bf360c</color>
+    <color name="colorAccent">#ff6e40</color>
+
+    <color name="colorRecieveText">#00FF00</color>
+    <color name="colorSendText">#82CAFF</color>
+    <color name="colorStatusText">#FFDB58</color>
+
+    <!-- Futuristic Theme Colors -->
+    <color name="neon_blue">#00FFFF</color>
+    <color name="electric_blue">#0080FF</color>
+    <color name="glass_surface_dark">#1A000033</color>
+    <color name="dark_background">#0D1117</color>
+    <color name="navy_gradient_end">#1E3A8A</color>
+</resources>
+

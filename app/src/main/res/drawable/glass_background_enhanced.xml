@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Base dark background -->
+    <item>
+        <shape>
+            <gradient
+                android:angle="135"
+                android:startColor="@color/dark_background"
+                android:centerColor="@color/colorPrimaryDark"
+                android:endColor="@color/navy_gradient_end"
+                android:type="linear" />
+        </shape>
+    </item>
+
+    <!-- Glass overlay effect -->
+    <item>
+        <shape>
+            <gradient
+                android:angle="45"
+                android:startColor="#10FFFFFF"
+                android:centerColor="#05FFFFFF"
+                android:endColor="#15FFFFFF"
+                android:type="linear" />
+        </shape>
+    </item>
+</layer-list>

@@ -1,0 +1,38 @@
+<resources>
+    <!-- Futuristic Glass Theme -->
+    <style name="AppTheme" parent="Theme.AppCompat.NoActionBar">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorAccent">@color/colorAccent</item>
+        <item name="android:windowBackground">@color/dark_background</item>
+        <item name="android:textColorPrimary">@color/colorRecieveText</item>
+        <item name="android:textColorSecondary">@color/electric_blue</item>
+        <item name="actionMenuTextColor">@color/colorSendText</item>
+    </style>
+
+    <style name="ChatMessageText">
+        <item name="android:textColor">@color/text_primary_light</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:padding">12dp</item>
+    </style>
+
+    <style name="ChatMessageTime">
+        <item name="android:textColor">@color/text_hint</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:padding">4dp</item>
+    </style>
+
+    <!-- Futuristic Button Style -->
+    <style name="FuturisticButton" parent="Widget.MaterialComponents.Button">
+        <item name="android:background">@drawable/futuristic_fab_background</item>
+        <item name="android:textColor">@color/text_primary_light</item>
+        <item name="android:elevation">8dp</item>
+    </style>
+
+    <!-- Toolbar Style -->
+    <style name="FuturisticToolbar" parent="Widget.MaterialComponents.Toolbar.Primary">
+        <item name="android:background">@color/futuristic_primary</item>
+        <item name="titleTextColor">@color/text_primary_light</item>
+    </style>
+</resources>
+
