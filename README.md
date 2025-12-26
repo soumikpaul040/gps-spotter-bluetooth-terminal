@@ -13,6 +13,7 @@
 
 ## 📋 Table of Contents
 - [🎯 Overview](#-overview)
+- [👨‍💻 Author](#-author)
 - [✨ Features](#-features)
 - [🎨 UI/UX](#-uiux)
 - [🔧 Technologies](#-technologies)
@@ -35,6 +36,12 @@ Spotter GPS is a modern Android application designed for seamless communication 
 - 🔗 **Bluetooth SPP Support**: Uses standard Bluetooth Serial Port Profile (UUID: 00001101-0000-1000-8000-00805F9B34FB)
 - 🎨 **Futuristic Theme**: Modern glass UI with navy blue and neon accents
 - 📱 **Android 5.0+**: Compatible with API 18+ (Android 4.3) to API 34
+
+## 👨‍💻 Author
+
+**Author:** Soumik Paul
+
+---
 
 ## ✨ Features
 
@@ -386,8 +393,7 @@ If you're still having issues:
 ```
 MIT License
 
-Copyright (c) 2019 Kai Morich
-Modified for Spotter GPS by TECHTOGREEN
+Copyright (c) 2025 Soumik Paul
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
